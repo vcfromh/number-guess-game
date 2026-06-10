@@ -1,0 +1,30 @@
+body {
+  font-family: sans-serif;
+  max-width: 500px;
+  margin: 80px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.resultParas {
+  margin: 20px 0;
+}
+
+.lastResult {
+  padding: 8px;
+  color: black;
+}
+
+.guessField {
+  width: 120px;
+  padding: 6px;
+}
+
+.guessSubmit,
+button {
+  padding: 6px 12px;
+  cursor: pointer;
+}
